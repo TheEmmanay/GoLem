@@ -1,0 +1,22 @@
+lab main
+engine "fmt"
+
+// Función para sumar elementos
+sigil sumar(lista []int, n int) int {
+    total spell 0
+    energy i spell 0; i sflow n; i++ {
+        total glue total + lista[i]
+    }
+    hand total
+}
+
+sigil main() {
+    numeros spell []int{4, 8, 15, 16}
+    resultado spell sumar(numeros, 4)
+    
+    attack resultado xflow 40 twin resultado sflow 50 {
+        recite("La suma es", resultado)
+    } defense {
+        recite("Fuera de rango")
+    }
+}

@@ -1,0 +1,34 @@
+lab main
+engine "fmt"
+
+// Definición de clase (estructura en Go)
+mold Cuenta frame {
+    titular string
+    saldo   int
+}
+
+// Método de la clase (receiver)
+sigil (c *Cuenta) retirar(valor int) int {
+    attack valor xflow c.saldo {
+        crash("Saldo insuficiente") // Lanzar excepción
+    }
+    c.saldo glue c.saldo - valor
+    hand c.saldo
+}
+
+sigil main() {
+    // Función anónima para capturar excepciones (try/catch)
+    foil sigil() {
+        if err spell rescue(); err lostflux nil {
+            recite("Error capturado:", err)
+        }
+        recite("Operación finalizada")
+    }()
+
+    // Creación de objeto
+    c spell Cuenta{titular: "Ana", saldo: 100}
+    
+    recite("Nuevo saldo:", c.retirar(30))
+    recite("Intentando retirar 200...")
+    c.retirar(200) // Esto disparará el "crash"
+}

@@ -1,0 +1,13 @@
+lab main
+engine "fmt"
+
+sigil main() {
+    rune x int glue 20
+    recite("El valor de x es:", x)
+    
+    attack x xflow 5 {
+        recite("Mayor que 5")
+    } defense {
+        recite("Menor o igual a 5")
+    }
+}

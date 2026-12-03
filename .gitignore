@@ -1,0 +1,11 @@
+# Go build artifacts
+/output/
+*.exe
+*.test
+*.out
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

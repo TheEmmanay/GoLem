@@ -1,0 +1,11 @@
+lab main
+engine "fmt"
+
+sigil main() {
+    numero spell 10
+    ? // Error lexico: simbolo no reconocido
+    
+    attack numero flux 10 {
+        recite("Faltan llaves"
+    // Error sintactico: falta cerrar paréntesis y llaves
+}
